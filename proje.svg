@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="240" viewBox="0 0 640 240">
+  <rect width="640" height="240" rx="12" fill="#20232a"/>
+  <text x="320" y="115" fill="#ffffff" font-family="sans-serif" font-size="34" text-anchor="middle">kodluyoruzilkrepo</text>
+  <text x="320" y="160" fill="#61dafb" font-family="sans-serif" font-size="18" text-anchor="middle">Git ve GitHub alıştırması</text>
+</svg>
